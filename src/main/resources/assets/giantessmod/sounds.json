@@ -1,0 +1,9 @@
+{
+  "stomp":       { "sounds": ["giantessmod:stomp1", "giantessmod:stomp2", "giantessmod:stomp3"] },
+  "grow":        { "sounds": ["giantessmod:grow"] },
+  "shrink":      { "sounds": ["giantessmod:shrink"] },
+  "wood_creak":  { "sounds": ["giantessmod:wood_creak"] },
+  "wood_snap":   { "sounds": ["giantessmod:wood_snap"] },
+  "crumble":     { "sounds": ["giantessmod:crumble"] },
+  "glass_break": { "sounds": ["giantessmod:glass_break"] }
+}

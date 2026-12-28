@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:dirt",
+    "#minecraft:base_stone_overworld",
+    "#minecraft:base_stone_nether",
+    "#minecraft:sand",
+    "#minecraft:snow",
+    "#minecraft:overworld_carver_replaceables",
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:netherrack",
+    "minecraft:end_stone",
+    { "id": "#c:ores", "required": false }
+  ]
+}

@@ -1,0 +1,8 @@
+Build the jar (needs JDK 21):
+  ./gradlew build        (Windows: gradlew.bat build)
+Your jar is then at build/libs/giantessmod-1.0.0.jar
+Upload that file to Modrinth: Game version 1.21.1, Loader NeoForge. MODRINTH.md is a ready description.
+
+No Java? Push this folder to a GitHub repo; Actions > Build > giantessmod-jar artifact is the jar.
+Bump the version in gradle.properties (mod_version) for each new upload.
+Sound source: tools/make_sounds.py
