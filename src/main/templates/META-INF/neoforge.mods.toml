@@ -8,7 +8,7 @@ version="${mod_version}"
 displayName="${mod_name}"
 authors="You"
 description='''
-Grow every 10 kills with smooth growth animations, craft Growth and Shrink Shards from mob drops, stomp with big sound effects, and smash through houses when you outgrow them.
+Grow every 10 kills with spring-animated growth, random growth spurts, camera effects and giant stomps. Fight Monster Girls (zombie, skeleton, creeper, ender, slime) who can become giantesses too, and steal an attribute from each one you defeat. Outgrow a house and it bursts apart.
 '''
 
 [[dependencies.${mod_id}]]

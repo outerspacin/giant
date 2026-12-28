@@ -1,4 +1,14 @@
 {
   "item.giantessmod.growth_shard": "Growth Shard",
-  "item.giantessmod.shrink_shard": "Shrink Shard"
+  "item.giantessmod.shrink_shard": "Shrink Shard",
+  "entity.giantessmod.zombie_girl": "Zombie Girl",
+  "item.giantessmod.zombie_girl_spawn_egg": "Zombie Girl Spawn Egg",
+  "entity.giantessmod.skeleton_girl": "Skeleton Girl",
+  "item.giantessmod.skeleton_girl_spawn_egg": "Skeleton Girl Spawn Egg",
+  "entity.giantessmod.creeper_girl": "Creeper Girl",
+  "item.giantessmod.creeper_girl_spawn_egg": "Creeper Girl Spawn Egg",
+  "entity.giantessmod.ender_girl": "Ender Girl",
+  "item.giantessmod.ender_girl_spawn_egg": "Ender Girl Spawn Egg",
+  "entity.giantessmod.slime_girl": "Slime Girl",
+  "item.giantessmod.slime_girl_spawn_egg": "Slime Girl Spawn Egg"
 }

@@ -1,6 +1,8 @@
 {
-  "stomp":       { "sounds": ["giantessmod:stomp1", "giantessmod:stomp2", "giantessmod:stomp3"] },
+  "stomp":       { "sounds": ["giantessmod:stomp1", "giantessmod:stomp2", "giantessmod:stomp3", "giantessmod:stomp4"] },
   "grow":        { "sounds": ["giantessmod:grow"] },
+  "grow_big":    { "sounds": ["giantessmod:grow_big"] },
+  "grow_voice":  { "sounds": ["giantessmod:voice1", "giantessmod:voice2", "giantessmod:voice4"] },
   "shrink":      { "sounds": ["giantessmod:shrink"] },
   "wood_creak":  { "sounds": ["giantessmod:wood_creak"] },
   "wood_snap":   { "sounds": ["giantessmod:wood_snap"] },

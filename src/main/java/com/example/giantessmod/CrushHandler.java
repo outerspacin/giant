@@ -168,6 +168,7 @@ public class CrushHandler {
             if (wood) play(level, p, GiantessMod.WOOD_SNAP.get(), scale, 0.9f + r.nextFloat() * 0.2f);
             if (other || broken > 20) play(level, p, GiantessMod.CRUMBLE.get(), scale, 0.9f + r.nextFloat() * 0.2f);
             d.putLong(SND_T, now);
+            Fx.shake(level, p.getX(), p.getY(), p.getZ(), (float) Math.min(2.0, 0.6 + scale / 8.0), 25);
         }
     }
 
@@ -197,6 +198,8 @@ public class CrushHandler {
                 if (dmg > 0.5f) t.hurt(level.damageSources().playerAttack(p), dmg);
             }
         }
+
+        Fx.shake(level, p.getX(), p.getY(), p.getZ(), (float) Math.min(2.0, scale * power / 8.0), 12);
 
         double rr = Math.min(radius, scale * 0.9);
         for (int i = 0; i < 32; i++) {
